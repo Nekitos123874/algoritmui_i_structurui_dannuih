@@ -161,7 +161,9 @@ import java.util.*;
         System.out.println("Стоимость: " + total + " тыс. руб.");
     }
 
-    static int find(int[] p, int x) { return p[x] == x ? x : (p[x] = find(p, x)); }
+    static int find(int[] p, int x) { 
+    return p[x] == x ? x : (p[x] = find(p, p[x])); 
+    }
 
     public static void main(String[] args) {
         //Граф задержек
